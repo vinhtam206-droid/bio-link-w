@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Kết nối với tôi | Bio Link</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="music-canvas"></canvas>
+
+    <div class="container">
+      <!-- 1. Ảnh đại diện -->
+      <div class="avatar-wrapper">
+        <img src="avatar.jpg" alt="Avatar" class="avatar" />
+      </div>
+
+      <!-- 2. Tên & Mô tả -->
+      <h1 class="name">Tên Của Bạn</h1>
+      <p class="bio">
+        Mô tả ngắn gọn về bản thân hoặc nội dung kênh của bạn ở đây.
+      </p>
+
+      <!-- 3. Danh sách liên kết -->
+      <div class="links-list">
+        <a
+          href="https://www.tiktok.com/@nhc.trung39"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-item tilt-card"
+        >
+          <div class="link-left">
+            <i class="fa-brands fa-tiktok"></i>
+            <span>TikTok</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow-icon"></i>
+        </a>
+
+        <a
+          href="https://www.youtube.com/@W-chill"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-item tilt-card"
+        >
+          <div class="link-left">
+            <i class="fa-brands fa-youtube"></i>
+            <span>YouTube</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow-icon"></i>
+        </a>
+
+        <a
+          href="https://www.facebook.com/profile.php?id=61582209184189"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-item tilt-card"
+        >
+          <div class="link-left">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Facebook</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow-icon"></i>
+        </a>
+
+        <a
+          href="https://www.instagram.com/w_wt26/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-item tilt-card"
+        >
+          <div class="link-left">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow-icon"></i>
+        </a>
+      </div>
+
+      <!-- 4. Mục nhạc bạn yêu thích là gì? -->
+      <section
+        class="favorite-music-box"
+        aria-label="Nhạc bạn yêu thích là gì?"
+      >
+        <div class="music-box-header">
+          <i class="fa-solid fa-music"></i>
+          <h2 class="music-box-title">Nhạc bạn yêu thích là gì?</h2>
+        </div>
+
+        <form id="music-form" class="music-form">
+          <input
+            type="text"
+            id="song-input"
+            class="music-input"
+            placeholder="Nhập tên bài hát hoặc ca sĩ..."
+            maxlength="80"
+            autocomplete="off"
+          />
+          <button type="submit" class="music-submit-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Gửi</span>
+          </button>
+        </form>
+
+        <p id="music-feedback" class="music-feedback"></p>
+        <div id="song-tags" class="song-tags"></div>
+      </section>
+
+      <footer>© 2026 • Designed by W</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
